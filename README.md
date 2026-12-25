@@ -47,6 +47,16 @@ The `.drawio` file is a layout reference for the course task, which requires the
 final architecture to be redrawn manually in Visio rather than submitted as an
 AIGC-generated image.
 
+## Framework overview
+
+![KQC-GraphRAG framework](figures/architecture.png)
+
+The final system is **M8 = frozen KQC (M3) + gated GraphLLM evidence**. KQC
+repairs patient-specific knowledge queries; the GraphLLM evidence head adds a
+significant F1 gain on NACC but is neutral on AIBL and not significant on ADNI.
+The editable layout is in
+[`docs/KQC_GraphRAG_architecture.drawio`](docs/KQC_GraphRAG_architecture.drawio).
+
 ## Repository structure
 
 ```text
