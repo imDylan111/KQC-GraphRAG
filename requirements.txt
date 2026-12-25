@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+torch>=2.0
+requests>=2.31
+# Optional LLM serving environment:
+# vllm>=0.6  (use a separate Python 3.10/3.11 environment; tested with vLLM 0.31.0)

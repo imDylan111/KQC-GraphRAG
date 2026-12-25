@@ -1,0 +1,19 @@
+Patient context (diagnosis is NOT provided):
+{context}
+Observed patient KG concepts:
+{concepts}
+
+Candidate paths (each path has an id, nodes, relations, target and tier):
+{paths}
+
+Task:
+For each selected path, assign:
+- relevance: 0 to 1
+- support: object with AD, MCI, NC scores from 0 to 1
+- conflict: 0 to 1 (evidence conflicts with the patient context or with other evidence)
+- polarity: "support", "oppose", or "neutral"
+Return at most 8 selected paths. Prefer mechanistic paths over phenotype-only paths.
+If no path is informative, return selected=[] and insufficient_evidence=true.
+
+JSON schema:
+{{"selected":[{{"path_id":"P001","relevance":0.8,"support":{{"AD":0.7,"MCI":0.2,"NC":0.1}},"conflict":0.1,"polarity":"support","reason":"short reason"}}],"insufficient_evidence":false}}

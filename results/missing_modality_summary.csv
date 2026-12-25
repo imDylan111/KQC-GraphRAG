@@ -1,0 +1,16 @@
+cohort,condition,f1_mean,auc_mean
+AIBL,full,0.7613,0.9306
+AIBL,drop_bio,0.4883,0.811
+AIBL,drop_ehr,0.8013,0.9342
+AIBL,drop_kg,0.6395,0.8884
+AIBL,drop_mri,0.7727,0.9349
+ADNI,full,0.7605,0.9139
+ADNI,drop_bio,0.4579,0.7755
+ADNI,drop_ehr,0.7755,0.9168
+ADNI,drop_kg,0.6373,0.8976
+ADNI,drop_mri,0.752,0.9138
+NACC,full,0.747,0.9147
+NACC,drop_bio,0.3544,0.6873
+NACC,drop_ehr,0.7362,0.9172
+NACC,drop_kg,0.6435,0.9023
+NACC,drop_mri,0.7411,0.9127
