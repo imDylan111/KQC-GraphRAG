@@ -49,7 +49,7 @@ AIGC-generated image.
 
 ## Framework overview
 
-![KQC-GraphRAG framework](figures/architecture.png)
+![KQC-GraphRAG framework](figures/KQC-GraphRAG.png)
 
 The final system is **M8 = frozen KQC (M3) + gated GraphLLM evidence**. KQC
 repairs patient-specific knowledge queries; the GraphLLM evidence head adds a
